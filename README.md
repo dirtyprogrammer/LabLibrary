@@ -14,14 +14,6 @@ A Python library containing 10 Deep Learning lab programs. It allows you to acce
 4. Extract the downloaded ZIP file.
 5. Locate the extracted `LabLibrary` folder.
 
-**Method 2: Clone using Git**
-
-Open your terminal and run:
-
-```bash
-git clone https://github.com/dirtyprogrammer/LabLibrary.git
-```
-
 ### Step 2: Install the Library
 
 Open Jupyter Notebook and execute:

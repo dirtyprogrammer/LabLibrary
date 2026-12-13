@@ -12,6 +12,7 @@ git clone https://github.com/dirtyprogrammer/LabLibrary.git L
 python -m pip install -e ./L/LabLibrary
 
 import mylabs
+
 mylabs.labone()
 
 ## Jupyter Notebook or Googel Colab :
@@ -20,6 +21,7 @@ mylabs.labone()
 %pip install -e ./L/LabLibrary
 
 import mylabs
+
 mylabs.labone()
 
 ## Google Colab : 
@@ -28,6 +30,7 @@ mylabs.labone()
 %pip install -e ./L/LabLibrary
 
 import mylabs
+
 mylabs.labone()
 
 

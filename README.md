@@ -4,9 +4,35 @@ A Python library containing 10 Deep Learning lab programs. It allows you to acce
 
 ## Installation Guide
 
-### Step 1: Download the Library
+## Method 1:
+Use Jupyter Notebook as priority
 
-**Method 1: Download ZIP (Recommended for beginners)**
+## VS Code Setup:
+git clone https://github.com/dirtyprogrammer/LabLibrary.git L
+python -m pip install -e ./L/LabLibrary
+
+import mylabs
+mylabs.labone()
+
+## Jupyter Notebook or Googel Colab :
+
+!git clone https://github.com/dirtyprogrammer/LabLibrary.git L
+%pip install -e ./L/LabLibrary
+
+import mylabs
+mylabs.labone()
+
+## Google Colab : 
+
+!git clone https://github.com/dirtyprogrammer/LabLibrary.git L
+%pip install -e ./L/LabLibrary
+
+import mylabs
+mylabs.labone()
+
+
+**Method 2: Download ZIP (Recommended for beginners)**
+### Step 1: Download the Library
 
 1. Open the [LabLibrary GitHub Repository](https://github.com/dirtyprogrammer/LabLibrary).
 2. Click the green **Code** button.

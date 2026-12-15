@@ -1,3 +1,4 @@
+#Implement Variational Autoencoders for image-denoising.
 import numpy as np
 import matplotlib.pyplot as plt
 from keras.models import Sequential

@@ -1,3 +1,4 @@
+# Write a program to implement XOR gates using Perceptron.
 import numpy as np
 
 def unitStep(v):

@@ -1,3 +1,4 @@
+#Design a deep NN, optimize the network with GradientDescent, and optimize the same with Stochastic gradient descent(SGD).
 import tensorflow as tf
 import numpy as np
 import matplotlib.pyplot as plt

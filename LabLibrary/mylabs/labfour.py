@@ -1,4 +1,4 @@
-
+#Implement Region-Based CNN for object detection.
 !pip install torch torchvision opencv-python matplotlib
 
 import torch

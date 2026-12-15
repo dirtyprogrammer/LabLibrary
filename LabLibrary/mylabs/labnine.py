@@ -1,3 +1,4 @@
+#Implementation of a Restricted Boltzmann Machine (RBM)that demonstrates stacking.
 import numpy as np
 from sklearn.linear_model import LogisticRegression
 from sklearn.metrics import accuracy_score

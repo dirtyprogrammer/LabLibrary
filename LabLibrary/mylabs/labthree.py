@@ -1,3 +1,4 @@
+#Classification of MNIST Dataset using CNN.
 import tensorflow as tf
 from tensorflow.keras import datasets, layers, models
 from tensorflow.keras.datasets import mnist

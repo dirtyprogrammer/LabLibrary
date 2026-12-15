@@ -1,3 +1,4 @@
+#Implement RNN for handwriting digit recognition.
 import numpy as np
 import tensorflow as tf
 from tensorflow.keras.datasets import mnist

@@ -18,6 +18,8 @@ mylabs.labone()
 ## Jupyter Notebook or Googel Colab :
 
 !git clone https://github.com/dirtyprogrammer/LabLibrary.git L
+
+
 %pip install -e ./L/LabLibrary
 
 import mylabs
@@ -27,6 +29,8 @@ mylabs.labone()
 ## Google Colab : 
 
 !git clone https://github.com/dirtyprogrammer/LabLibrary.git L
+
+
 %pip install -e ./L/LabLibrary
 
 import mylabs
